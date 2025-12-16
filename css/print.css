@@ -1,0 +1,57 @@
+/* --- PRINT STYLES --- */
+@media print {
+    .header, 
+    .footer, 
+    .btn, 
+    .nav-menu, 
+    .no-print, 
+    .interactive-elements,
+    .hero-banner,
+    .search-bar,
+    .newsletter-section,
+    .stats-section,
+    .reviews-slider {
+        display: none !important;
+    }
+    
+    body {
+        background: white !important;
+        color: black !important;
+    }
+    
+    img {
+        filter: grayscale(100%);
+        max-width: 100%;
+    }
+    
+    .print-only {
+        display: block !important;
+        border: 2px solid #000;
+        padding: 20px;
+        margin-top: 20px;
+    }
+    
+    h1, h2, h3 {
+        page-break-after: avoid;
+        color: black;
+    }
+    
+    .comp-card {
+        page-break-inside: avoid;
+        border: 1px solid #000;
+        color: black;
+    }
+    
+    a {
+        color: black;
+        text-decoration: underline;
+    }
+    
+    p {
+        color: black;
+    }
+}
+
+.print-only {
+    display: none;
+}

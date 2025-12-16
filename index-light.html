@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Главная - Моя семья мой космос</title>
+    
+    <!-- ОСНОВНЫЕ СТИЛИ -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- КОМПОНЕНТЫ -->
+    <link rel="stylesheet" href="css/components.css">
+    <!-- СТИЛИ ГЛАВНОЙ СТРАНИЦЫ -->
+    <link rel="stylesheet" href="css/index-page.css">
+    <!-- АДАПТИВНОСТЬ -->
+    <link rel="stylesheet" href="css/responsive.css">
+    <!-- ПЕЧАТЬ -->
+    <link rel="stylesheet" href="css/print.css">
+</head>
+<body class="light-theme">
+    
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">🚀 МОЯ СЕМЬЯ – МОЙ КОСМОС</div>
+        <nav class="nav-menu">
+            <a href="registration.html">📝 Регистрация</a>
+            <a href="#auth">🔐 Авторизация</a>
+            <a href="account.html">👤 Кабинет</a>
+            <a href="#about">ℹ️ О нас</a>
+            <a href="#competitions">🎯 Конкурсы</a>
+            <a href="#search">🔍 Поиск</a>
+            <a href="#footer">📞 Контакты</a>
+            <a href="index.html" title="Переключить тему" style="font-size: 1.2rem;">🌙</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO BANNER (Центрирована) -->
+        <div style="display: flex; justify-content: center; padding: 20px;">
+            <section class="hero-banner" style="margin: 0;">
+                <div class="hero-content">
+                    <h1>Добро пожаловать в галактику семейных праздников! 🌌</h1>
+                    <p>Присоединяйтесь к захватывающему мероприятию "Год семьи" и создайте незабываемые воспоминания со своими близкими</p>
+                    <div class="hero-cta">
+                        <a href="registration.html" class="btn">Зарегистрироваться</a>
+                        <a href="#competitions" class="btn" style="background: transparent; color: white; border: 2px solid white;">Узнать больше</a>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- STATS SECTION (Центрирована) -->
+        <section class="stats-section">
+            <div class="stat-card">
+                <div class="stat-number">500+</div>
+                <div class="stat-label">Участников ежегодно</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">25+</div>
+                <div class="stat-label">Увлекательных конкурсов</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">10</div>
+                <div class="stat-label">Часов развлечений</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-number">100%</div>
+                <div class="stat-label">Рекомендуют друзьям</div>
+            </div>
+        </section>
+
+        <!-- АВТОРИЗАЦИЯ (Центрирована) -->
+        <section id="auth">
+            <h2>Вход в систему</h2>
+            <form>
+                <div class="form-group">
+                    <label>📧 Электронная почта</label>
+                    <input type="email" class="form-control" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label>🔑 Пароль</label>
+                    <input type="password" class="form-control" placeholder="••••••••" required>
+                </div>
+                <button type="submit" class="btn" style="width: 100%; margin-top: 10px;">Войти</button>
+                <div style="text-align: center; margin-top: 15px;">
+                    <a href="#" style="font-size: 0.9rem; color: var(--accent-main);">🔄 Забыли пароль?</a>
+                </div>
+            </form>
+        </section>
+
+        <!-- О НАС (Центрирована) -->
+        <section id="about">
+            <h2>О проекте</h2>
+            <div class="about-section">
+                <div class="about-text">
+                    <p style="font-size: 1.1rem; line-height: 1.8;">
+                        <strong>"Моя семья – мой космос"</strong> - это уникальный праздник, посвященный укреплению семейных связей и созданию красивых воспоминаний. Мы верим, что семья - это самая важная ценность в жизни каждого человека.
+                    </p>
+                    <p style="margin-top: 20px;">
+                        Наше мероприятие объединяет семьи через конкурсы, игры, творческие мастер-классы и яркие развлечения. Каждый час праздника наполнен радостью и позитивом!
+                    </p>
+                    <p style="margin-top: 20px;">
+                        <strong>Присоединяйтесь к нам и создайте волшебные моменты со своими любимыми людьми! 💫</strong>
+                    </p>
+                </div>
+                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 300'%3E%3Crect fill='%231E293B' width='400' height='300'/%3E%3Ccircle cx='200' cy='150' r='80' fill='%238B5CF6' opacity='0.2'/%3E%3Ccircle cx='100' cy='100' r='40' fill='%2338BDF8' opacity='0.3'/%3E%3Ccircle cx='300' cy='200' r='50' fill='%2338BDF8' opacity='0.2'/%3E%3Ctext x='200' y='160' font-size='48' text-anchor='middle' fill='%238B5CF6'%3E👨‍👩‍👧‍👦%3C/text%3E%3C/svg%3E" class="about-image">
+            </div>
+        </section>
+
+        <!-- ВИДЕО СЕКЦИЯ -->
+        <section id="video-section" style="padding: 80px 20px; background: linear-gradient(135deg, rgba(139, 92, 246, 0.05), rgba(56, 189, 248, 0.05));">
+            <div style="max-width: 1200px; margin: 0 auto;">
+                <h2 style="text-align: center; margin-bottom: 20px; font-size: 2rem; color: var(--text-primary);">🎬 Смотрите наше видео</h2>
+                <p style="text-align: center; color: var(--text-secondary); margin-bottom: 40px; font-size: 1.1rem;">Узнайте больше о нашем мероприятии</p>
+        
+                <!-- ВИДЕО КОНТЕЙНЕР (Адаптивный) -->
+                <div style="position: relative; width: 100%; max-width: 900px; margin: 0 auto; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-lg);">
+                    <iframe 
+                        style="position: absolute; top: 0; left: 0; width: 100%; height: 100%;"
+                        src="https://www.youtube.com/embed/dQw4w9WgXcQ?si=3Wk6DwA4qCjDQRU2" 
+                        title="YouTube video player" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+                        referrerpolicy="strict-origin-when-cross-origin" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FEATURES (Центрирована) -->
+        <section>
+            <h2>Почему выбирают нас</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🎯</div>
+                    <h4>Разнообразные конкурсы</h4>
+                    <p style="color: var(--text-secondary);">От спортивных до творческих - есть что-то для каждого</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍👩‍👧‍👦</div>
+                    <h4>Для всей семьи</h4>
+                    <p style="color: var(--text-secondary);">Мероприятие подходит для всех возрастов</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🏆</div>
+                    <h4>Награды и призы</h4>
+                    <p style="color: var(--text-secondary);">Все участники получат ценные подарки</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🌟</div>
+                    <h4>Безупречный сервис</h4>
+                    <p style="color: var(--text-secondary);">Опытная команда организаторов</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h4>Удобное расположение</h4>
+                    <p style="color: var(--text-secondary);">Центр города, легко добраться</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h4>Доступные цены</h4>
+                    <p style="color: var(--text-secondary);">Привлекательные предложения для семей</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- КОНКУРСЫ (СЛАЙДЕР) (Центрирована) -->
+        <section>
+            <h2>Популярные конкурсы</h2>
+            <div class="hero-slider" style="margin-top: 30px;">
+                <div class="slider-track">
+                    <div class="slide">
+                        <svg viewBox="0 0 1200 400" style="width: 100%; height: 400px;">
+                            <defs>
+                                <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#8B5CF6;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#38BDF8;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="1200" height="400" fill="url(#grad1)"/>
+                            <text x="600" y="200" font-size="80" text-anchor="middle" fill="white" font-weight="bold">🎨</text>
+                        </svg>
+                        <div class="slide-content">
+                            <h3>Звездная эстафета</h3>
+                            <div class="rating">⭐️⭐️⭐️⭐️⭐️ (5.0)</div>
+                            <p style="margin: 10px 0;">Захватывающая командная гонка для всей семьи!</p>
+                            <a href="competition.html" class="btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <svg viewBox="0 0 1200 400" style="width: 100%; height: 400px;">
+                            <defs>
+                                <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#10B981;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#06B6D4;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="1200" height="400" fill="url(#grad2)"/>
+                            <text x="600" y="200" font-size="80" text-anchor="middle" fill="white" font-weight="bold">🍽️</text>
+                        </svg>
+                        <div class="slide-content">
+                            <h3>Космический ужин</h3>
+                            <div class="rating">⭐️⭐️⭐️⭐️ (4.8)</div>
+                            <p style="margin: 10px 0;">Кулинарное соревнование с оригинальными рецептами</p>
+                            <a href="competition.html" class="btn">Подробнее</a>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <svg viewBox="0 0 1200 400" style="width: 100%; height: 400px;">
+                            <defs>
+                                <linearGradient id="grad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#F59E0B;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#EF4444;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <rect width="1200" height="400" fill="url(#grad3)"/>
+                            <text x="600" y="200" font-size="80" text-anchor="middle" fill="white" font-weight="bold">🎭</text>
+                        </svg>
+                        <div class="slide-content">
+                            <h3>Талантливая семья</h3>
+                            <div class="rating">⭐️⭐️⭐️⭐️⭐️ (4.9)</div>
+                            <p style="margin: 10px 0;">Творческий конкурс для проявления ваших способностей</p>
+                            <a href="competition.html" class="btn">Подробнее</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- СЕТКА КОНКУРСОВ (Центрирована) -->
+        <section id="competitions">
+            <h2>Все конкурсы</h2>
+            <div class="competitions-grid">
+                <div class="comp-card">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 180px;">
+                        <rect fill="#8B5CF6" width="300" height="200"/>
+                        <text x="150" y="100" font-size="60" text-anchor="middle" fill="white">🚀</text>
+                    </svg>
+                    <div class="comp-card-content">
+                        <h4>Ракета мечты</h4>
+                        <p>Конструирование и запуск бумажных ракет. Записей: 45 | Рейтинг: 4.9</p>
+                        <a href="account.html" class="btn">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="comp-card">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 180px;">
+                        <rect fill="#38BDF8" width="300" height="200"/>
+                        <text x="150" y="100" font-size="60" text-anchor="middle" fill="white">🌙</text>
+                    </svg>
+                    <div class="comp-card-content">
+                        <h4>Луноход-1</h4>
+                        <p>Робототехнический конкурс на созданных моделях. Записей: 30 | Рейтинг: 4.5</p>
+                        <a href="account.html" class="btn">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="comp-card">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 180px;">
+                        <rect fill="#10B981" width="300" height="200"/>
+                        <text x="150" y="100" font-size="60" text-anchor="middle" fill="white">⭐️</text>
+                    </svg>
+                    <div class="comp-card-content">
+                        <h4>Гравитация</h4>
+                        <p>Физические эксперименты и головоломки. Записей: 12 | Рейтинг: 4.2</p>
+                        <a href="account.html" class="btn">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="comp-card">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 180px;">
+                        <rect fill="#F59E0B" width="300" height="200"/>
+                        <text x="150" y="100" font-size="60" text-anchor="middle" fill="white">🛰️</text>
+                    </svg>
+                    <div class="comp-card-content">
+                        <h4>Спутники</h4>
+                        <p>Интерактивный конкурс знаний о космосе. Записей: 89 | Рейтинг: 5.0</p>
+                        <a href="account.html" class="btn">Записаться</a>
+                    </div>
+                </div>
+
+                <div class="comp-card">
+                    <svg viewBox="0 0 300 200" style="width: 100%; height: 180px;">
+                        <rect fill="#EF4444" width="300" height="200"/>
+                        <text x="150" y="100" font-size="60" text-anchor="middle" fill="white">👽</text>
+                    </svg>
+                    <div class="comp-card-content">
+                        <h4>Марсианин</h4>
+                        <p>Ролевая игра с неожиданными испытаниями. Записей: 5 | Рейтинг: 3.8</p>
+                        <a href="account.html" class="btn">Записаться</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ПОИСК (Центрирована) -->
+        <section id="search">
+            <h2>Быстрый поиск конкурса</h2>
+            <div class="search-bar">
+                <input type="text" list="contests" placeholder="Введите название конкурса...">
+                <datalist id="contests">
+                    <option value="Ракета мечты">
+                    <option value="Луноход-1">
+                    <option value="Гравитация">
+                    <option value="Спутники">
+                    <option value="Марсианин">
+                    <option value="Звездная эстафета">
+                    <option value="Космический ужин">
+                    <option value="Талантливая семья">
+                </datalist>
+                <button>🔍 Поиск</button>
+            </div>
+        </section>
+
+        <!-- ОТЗЫВЫ (Центрирована) -->
+        <section>
+            <h2>Отзывы участников</h2>
+            <div class="reviews-slider">
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar">А</div>
+                        <div class="review-author">
+                            <h4>Анна Петрова</h4>
+                            <div class="review-date">15 июня 2024</div>
+                        </div>
+                    </div>
+                    <div class="review-rating">⭐️⭐️⭐️⭐️⭐️</div>
+                    <div class="review-text">
+                        "Это был лучший день в жизни моей семьи! Конкурсы были интересные, атмосфера волшебная. Спасибо организаторам за такой замечательный праздник!"
+                    </div>
+                    <a href="competition.html" style="color: var(--accent-main); font-size: 0.9rem;">→ Читать полный отзыв</a>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #10B981, #06B6D4);">И</div>
+                        <div class="review-author">
+                            <h4>Иван Сидоров</h4>
+                            <div class="review-date">10 июня 2024</div>
+                        </div>
+                    </div>
+                    <div class="review-rating">⭐️⭐️⭐️⭐️⭐️</div>
+                    <div class="review-text">
+                        "Нас пригласили друзья, и мы не жалеем! Дети были в восторге, мы же наслаждались приятной компанией. Обязательно вернемся в следующем году!"
+                    </div>
+                    <a href="competition.html" style="color: var(--accent-main); font-size: 0.9rem;">→ Читать полный отзыв</a>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="review-avatar" style="background: linear-gradient(135deg, #F59E0B, #EF4444);">М</div>
+                        <div class="review-author">
+                            <h4>Марья Ивановна</h4>
+                            <div class="review-date">5 июня 2024</div>
+                        </div>
+                    </div>
+                    <div class="review-rating">⭐️⭐️⭐️⭐️</div>
+                    <div class="review-text">
+                        "Очень понравилось организация и внимание к деталям. Единственное - хотелось бы побольше перерывов между конкурсами. В целом, очень рекомендую!"
+                    </div>
+                    <a href="competition.html" style="color: var(--accent-main); font-size: 0.9rem;">→ Читать полный отзыв</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- NEWSLETTER (Центрирована) -->
+        <section>
+            <div class="newsletter-section">
+                <div class="newsletter-content">
+                    <h3>📬 Подпишитесь на новости</h3>
+                    <p>Получайте информацию о новых конкурсах, специальных предложениях и обновлениях</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Ваш Email" required>
+                        <button type="submit">Подписаться</button>
+                    </div>
+                    <div class="newsletter-checkbox">
+                        <input type="checkbox" required>
+                        <span>Согласен на обработку персональных данных</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="footer">
+        <div class="footer-content">
+            <div class="footer-contact">
+                <a href="tel:+74842234567">📞 +7 (4842) 23-45-67</a>
+                <span style="color: var(--text-muted);">|</span>
+                <a href="mailto:family@cosmos.ru">📧 family@cosmos.ru</a>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">🏠 Главная (Темная)</a>
+                <a href="index-light.html">☀️ Главная (Светлая)</a>
+                <a href="registration.html">📝 Регистрация</a>
+                <a href="competition.html">🎯 Конкурс</a>
+                <a href="account.html">👤 Личный кабинет</a>
+                <a href="404.html">⚠️ 404</a>
+            </div>
+            <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+                <p>© 2025 "Моя семья – мой космос". Все права защищены. ✨</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Личный кабинет - Моя семья мой космос</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/index-page.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/print.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">🚀 МОЯ СЕМЬЯ – МОЙ КОСМОС</div>
+        <nav class="nav-menu">
+            <a href="index.html">🏠 Главная</a>
+            <a href="index.html#about">ℹ️ О нас</a>
+            <a href="index.html#competitions">🎯 Конкурсы</a>
+            <a href="account.html" style="color: var(--accent-main);">👤 Кабинет</a>
+            <a href="index.html#footer">📞 Контакты</a>
+            <a href="index.html" class="btn" style="background: var(--danger); color: white; padding: 8px 16px; font-size: 0.9rem;">🚪 Выход</a>
+            <a href="index-light.html" title="Переключить тему" style="font-size: 1.2rem;">☀️</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ПРОФИЛЬ ПОЛЬЗОВАТЕЛЯ -->
+        <section style="padding: 60px 20px; text-align: center;">
+            <div style="display: flex; flex-direction: column; align-items: center; gap: 20px;">
+                <div style="width: 100px; height: 100px; border-radius: 50%; background: linear-gradient(135deg, var(--accent-main), var(--accent-secondary)); display: flex; align-items: center; justify-content: center; font-size: 3rem;">👨‍👩‍👧‍👦</div>
+                <div>
+                    <h1 style="margin-bottom: 5px;">Добро пожаловать, Космонавт! 👋</h1>
+                    <p style="color: var(--text-muted); margin: 0;">family@cosmos.ru</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ОСНОВНОЙ КОНТЕНТ -->
+        <section style="max-width: 900px; margin: 0 auto 60px; display: grid; grid-template-columns: 1fr 1fr; gap: 30px; padding: 20px;">
+            
+            <!-- ЛЕВАЯ КОЛОНКА: ЗАПИСЬ НА КОНКУРС -->
+            <div>
+                <div style="background: var(--bg-secondary); padding: 30px; border-radius: 12px; border: 1px solid var(--border-color);">
+                    <h2 style="font-size: 1.5rem; margin-bottom: 25px; text-align: center; color: var(--accent-main);">🎯 Записаться на конкурс</h2>
+
+                    <form method="POST" action="#">
+                        <!-- ВЫБОР КОНКУРСА -->
+                        <div class="form-group">
+                            <label>Выберите конкурс *</label>
+                            <select class="form-control" required>
+                                <option value="">-- Выберите конкурс --</option>
+                                <option value="1">🚀 Ракета мечты</option>
+                                <option value="2">🌙 Луноход-1</option>
+                                <option value="3">⭐️ Гравитация</option>
+                                <option value="4">🛰️ Спутники</option>
+                                <option value="5">👽 Марсианин</option>
+                                <option value="6">🎨 Звездная эстафета</option>
+                                <option value="7">🍽️ Космический ужин</option>
+                                <option value="8">🎭 Талантливая семья</option>
+                            </select>
+                        </div>
+
+                        <!-- ДАТА -->
+                        <div class="form-group">
+                            <label>Дата мероприятия *</label>
+                            <input type="date" class="form-control" value="2024-07-08" readonly>
+                            <small style="color: var(--text-muted); margin-top: 5px; display: block;">Мероприятие проходит: 8 июля 2024</small>
+                        </div>
+
+                        <!-- ВРЕМЯ -->
+                        <div class="form-group">
+                            <label>Выберите время *</label>
+                            <select class="form-control" required>
+                                <option value="">-- Выберите время --</option>
+                                <option value="09:00">09:00 - 10:00</option>
+                                <option value="10:00">10:00 - 11:00</option>
+                                <option value="11:00">11:00 - 12:00</option>
+                                <option value="12:00">12:00 - 13:00</option>
+                                <option value="13:00">13:00 - 14:00</option>
+                                <option value="14:00">14:00 - 15:00</option>
+                                <option value="15:00">15:00 - 16:00</option>
+                                <option value="16:00">16:00 - 17:00</option>
+                                <option value="17:00">17:00 - 18:00</option>
+                                <option value="18:00">18:00 - 19:00</option>
+                                <option value="19:00">19:00 - 20:00</option>
+                                <option value="20:00">20:00 - 21:00</option>
+                            </select>
+                        </div>
+
+                        <!-- КОЛИЧЕСТВО УЧАСТНИКОВ -->
+                        <div class="form-group">
+                            <label>Количество участников семьи *</label>
+                            <select class="form-control" required>
+                                <option value="">-- Выберите количество --</option>
+                                <option value="1">1 человек</option>
+                                <option value="2">2 человека</option>
+                                <option value="3">3 человека</option>
+                                <option value="4">4 человека</option>
+                                <option value="5">5 и более человек</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn" style="width: 100%; margin-top: 20px; padding: 12px;">🚀 Записаться</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- ПРАВАЯ КОЛОНКА: МОИ ЗАПИСИ -->
+            <div>
+                <div style="background: var(--bg-secondary); padding: 30px; border-radius: 12px; border: 1px solid var(--border-color);">
+                    <h2 style="font-size: 1.5rem; margin-bottom: 25px; text-align: center; color: var(--accent-main);">📋 Мои записи</h2>
+
+                    <!-- ЗАПИСЬ 1 -->
+                    <div style="background: var(--bg-tertiary); padding: 20px; border-radius: 8px; margin-bottom: 15px; border-left: 4px solid var(--accent-main);">
+                        <h4 style="margin: 0 0 10px 0; color: white;">🚀 Ракета мечты</h4>
+                        <p style="margin: 5px 0; font-size: 0.95rem; color: var(--text-secondary);">📅 8 июля 2024</p>
+                        <p style="margin: 5px 0; font-size: 0.95rem; color: var(--text-secondary);">⏰ 14:00 - 15:00</p>
+                        <p style="margin: 5px 0; font-size: 0.95rem; color: var(--text-secondary);">👥 4 участника</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <a href="#" class="btn btn-secondary" style="flex: 1; padding: 8px; font-size: 0.9rem; text-align: center;">✏️ Изменить</a>
+                            <a href="#" class="btn" style="flex: 1; padding: 8px; font-size: 0.9rem; background: var(--danger); text-align: center;">🗑️ Отменить</a>
+                        </div>
+                    </div>
+
+                    <!-- ЗАПИСЬ 2 -->
+                    <div style="background: var(--bg-tertiary); padding: 20px; border-radius: 8px; border-left: 4px solid var(--success);">
+                        <h4 style="margin: 0 0 10px 0; color: white;">⭐️ Гравитация</h4>
+                        <p style="margin: 5px 0; font-size: 0.95rem; color: var(--text-secondary);">📅 8 июля 2024</p>
+                        <p style="margin: 5px 0; font-size: 0.95rem; color: var(--text-secondary);">⏰ 18:00 - 19:00</p>
+                        <p style="margin: 5px 0; font-size: 0.95rem; color: var(--text-secondary);">👥 2 участника</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <a href="#" class="btn btn-secondary" style="flex: 1; padding: 8px; font-size: 0.9rem; text-align: center;">✏️ Изменить</a>
+                            <a href="#" class="btn" style="flex: 1; padding: 8px; font-size: 0.9rem; background: var(--danger); text-align: center;">🗑️ Отменить</a>
+                        </div>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--border-color);">
+                        <a href="schedule.html" style="color: var(--accent-main); font-weight: 600;">📅 Посмотреть полное расписание →</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ИНФОРМАЦИЯ О ПРОФИЛЕ -->
+        <section style="max-width: 900px; margin: 0 auto 60px; padding: 20px;">
+            <div style="background: var(--bg-secondary); padding: 30px; border-radius: 12px; border: 1px solid var(--border-color);">
+                <h2 style="font-size: 1.5rem; margin-bottom: 25px; color: var(--accent-main);">👤 Информация профиля</h2>
+                
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">📧 Email</p>
+                        <p style="font-size: 1.1rem; font-weight: 600; margin: 5px 0 15px;">family@cosmos.ru</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">👤 Имя</p>
+                        <p style="font-size: 1.1rem; font-weight: 600; margin: 5px 0 15px;">Иван Сидоров</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">🎂 Возраст</p>
+                        <p style="font-size: 1.1rem; font-weight: 600; margin: 5px 0 15px;">35 лет</p>
+                    </div>
+                    <div>
+                        <p style="color: var(--text-muted); font-size: 0.9rem; margin: 0;">📋 Статус</p>
+                        <p style="font-size: 1.1rem; font-weight: 600; margin: 5px 0 15px;">✅ Активный</p>
+                    </div>
+                </div>
+
+                <a href="#" class="btn btn-secondary" style="margin-top: 20px; width: 100%; text-align: center; display: block; padding: 12px;">✏️ Редактировать профиль</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="footer">
+        <div class="footer-content">
+            <div class="footer-contact">
+                <a href="tel:+74842234567">📞 +7 (4842) 23-45-67</a>
+                <span style="color: var(--text-muted);">|</span>
+                <a href="mailto:family@cosmos.ru">📧 family@cosmos.ru</a>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">🏠 Главная (Темная)</a>
+                <a href="index-light.html">☀️ Главная (Светлая)</a>
+                <a href="registration.html">📝 Регистрация</a>
+                <a href="competition.html">🎯 Конкурс</a>
+                <a href="account.html">👤 Личный кабинет</a>
+                <a href="404.html">⚠️ 404</a>
+            </div>
+            <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+                <p>© 2025 "Моя семья – мой космос". Все права защищены. ✨</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

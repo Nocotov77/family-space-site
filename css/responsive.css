@@ -1,0 +1,306 @@
+/* --- RESPONSIVE DESIGN (Адаптивность) --- */
+
+/* BREAKPOINT 1: Планшеты (1024px) */
+@media (max-width: 1024px) {
+    .nav-menu {
+        gap: 15px;
+    }
+    
+    .nav-menu a {
+        font-size: 0.9rem;
+    }
+    
+    section {
+        padding: 50px 15px;
+    }
+    
+    h1 { font-size: 2.5rem; }
+    h2 { font-size: 2rem; }
+    
+    .hero-banner {
+        padding: 60px 15px;
+    }
+    
+    .newsletter-section {
+        padding: 40px 20px;
+    }
+}
+
+/* BREAKPOINT 2: Планшеты среднего размера (900px) */
+@media (max-width: 900px) {
+    .competitions-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+    
+    .stats-section {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .hero-banner h1 {
+        font-size: 2.5rem;
+    }
+    
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .about-section {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* BREAKPOINT 3: Телефоны большие / планшеты маленькие (768px) */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 12px 15px;
+    }
+    
+    .nav-menu {
+        flex-direction: column;
+        width: 100%;
+        gap: 8px;
+        display: none;
+    }
+    
+    .header:hover .nav-menu {
+        display: flex;
+    }
+    
+    h1 { font-size: 2rem; }
+    h2 { font-size: 1.75rem; }
+    h3 { font-size: 1.5rem; }
+    
+    .hero-banner {
+        padding: 50px 15px;
+        margin-bottom: 40px;
+    }
+    
+    .hero-banner h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-banner p {
+        font-size: 1rem;
+    }
+    
+    .hero-cta {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .hero-cta .btn {
+        width: 100%;
+    }
+    
+    .competitions-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats-section {
+        grid-template-columns: 1fr;
+        margin: 40px auto;
+        padding: 40px 15px;
+    }
+    
+    section {
+        padding: 40px 15px;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    
+    .form-row .form-control {
+        flex: 1;
+    }
+    
+    .newsletter-form {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .newsletter-form input,
+    .newsletter-form button {
+        width: 100%;
+    }
+    
+    .search-bar {
+        flex-direction: column;
+        width: 100%;
+    }
+    
+    .search-bar input,
+    .search-bar button {
+        width: 100%;
+    }
+    
+    .about-section {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .reviews-slider {
+        grid-template-columns: 1fr;
+    }
+    
+    #auth form {
+        max-width: 100%;
+        padding: 30px 20px;
+    }
+}
+
+/* BREAKPOINT 4: Телефоны средние (600px) */
+@media (max-width: 600px) {
+    .slide svg,
+    .slide img {
+        height: 250px;
+    }
+    
+    .slide-content {
+        padding: 20px;
+    }
+    
+    .slide-content h3 {
+        font-size: 1.25rem;
+    }
+    
+    .hero-slider {
+        padding: 15px;
+    }
+    
+    .newsletter-section {
+        padding: 30px 15px;
+        margin: 40px 0;
+    }
+    
+    .footer-nav {
+        gap: 10px;
+    }
+    
+    .footer-nav a {
+        font-size: 0.85rem;
+    }
+    
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.3rem; }
+    h3 { font-size: 1.1rem; }
+    h4 { font-size: 1rem; }
+    
+    .btn {
+        padding: 10px 16px;
+        font-size: 0.9rem;
+    }
+    
+    .form-control {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+    
+    .stat-number {
+        font-size: 2rem;
+    }
+    
+    .search-bar input {
+        min-width: 100%;
+    }
+    
+    .feature-card {
+        padding: 20px 15px;
+    }
+    
+    .review-card {
+        padding: 20px;
+    }
+}
+
+/* BREAKPOINT 5: Телефоны маленькие (480px) */
+@media (max-width: 480px) {
+    .nav-menu {
+        gap: 6px;
+    }
+    
+    .logo {
+        font-size: 1rem;
+    }
+    
+    section {
+        padding: 30px 12px;
+    }
+    
+    .comp-card {
+        border-radius: 8px;
+    }
+    
+    .form-control {
+        padding: 10px 12px;
+        font-size: 0.95rem;
+    }
+    
+    .footer {
+        padding: 30px 12px;
+    }
+    
+    .footer-contact a {
+        margin: 0 5px;
+        font-size: 0.9rem;
+        display: block;
+        margin-bottom: 10px;
+    }
+    
+    .review-header {
+        gap: 10px;
+    }
+    
+    .review-avatar {
+        width: 40px;
+        height: 40px;
+        font-size: 1rem;
+    }
+    
+    .hero-banner {
+        padding: 30px 12px;
+        margin-bottom: 30px;
+    }
+    
+    .hero-banner h1 {
+        font-size: 1.5rem;
+    }
+    
+    .hero-banner p {
+        font-size: 0.9rem;
+        margin-bottom: 20px;
+    }
+    
+    .hero-cta .btn {
+        padding: 10px 20px;
+        font-size: 0.85rem;
+    }
+    
+    .stats-section {
+        grid-template-columns: 1fr;
+        margin: 30px auto;
+        padding: 30px 12px;
+    }
+    
+    .stat-card {
+        padding: 20px 15px;
+    }
+    
+    .newsletter-content p {
+        font-size: 0.9rem;
+    }
+    
+    .newsletter-checkbox {
+        font-size: 0.85rem;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

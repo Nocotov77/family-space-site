@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 - Страница не найдена</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/index-page.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/print.css">
+    
+    <style>
+        .error-container {
+            text-align: center;
+            padding: 100px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 60vh;
+        }
+
+        .error-code {
+            font-size: 150px;
+            font-weight: 700;
+            background: linear-gradient(135deg, var(--accent-main), var(--accent-secondary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin: 0;
+            line-height: 1;
+        }
+
+        .error-message {
+            font-size: 2rem;
+            font-weight: 700;
+            margin: 20px 0 15px 0;
+            color: var(--text-primary);
+        }
+
+        .error-description {
+            font-size: 1.1rem;
+            color: var(--text-secondary);
+            max-width: 600px;
+            margin: 0 auto 20px auto;
+            line-height: 1.8;
+        }
+
+        .error-animation {
+            font-size: 100px;
+            animation: float 3s ease-in-out infinite;
+            margin-bottom: 30px;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        .error-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .error-code {
+                font-size: 80px;
+            }
+
+            .error-message {
+                font-size: 1.5rem;
+            }
+
+            .error-animation {
+                font-size: 60px;
+            }
+
+            .error-buttons {
+                flex-direction: column;
+            }
+
+            .error-buttons .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body class="dark-theme">
+    
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">🚀 МОЯ СЕМЬЯ – МОЙ КОСМОС</div>
+        <nav class="nav-menu">
+            <a href="index.html">🏠 Главная</a>
+            <a href="registration.html">📝 Регистрация</a>
+            <a href="account.html">👤 Кабинет</a>
+            <a href="index.html#about">ℹ️ О нас</a>
+            <a href="index.html#competitions">🎯 Конкурсы</a>
+            <a href="index.html#footer">📞 Контакты</a>
+            <a href="index-light.html" title="Переключить тему" style="font-size: 1.2rem;">☀️</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="error-container">
+            <!-- АНИМИРОВАННЫЙ ЭЛЕМЕНТ -->
+            <div class="error-animation">🛸</div>
+
+            <!-- КОД ОШИБКИ -->
+            <h1 class="error-code">404</h1>
+
+            <!-- СООБЩЕНИЕ -->
+            <h2 class="error-message">Страница не найдена</h2>
+
+            <!-- ОПИСАНИЕ -->
+            <p class="error-description">
+                Кажется, вы свернули не в ту туманность! 🌌<br>
+                Эта страница потерялась где-то в космосе...
+            </p>
+
+            <!-- КНОПКИ -->
+            <div class="error-buttons">
+                <a href="index.html" class="btn" style="padding: 14px 32px; font-size: 1rem;">🚀 Вернуться на главную</a>
+                <a href="index.html#competitions" class="btn btn-secondary" style="padding: 14px 32px; font-size: 1rem;">🎯 К конкурсам</a>
+            </div>
+
+            <!-- ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ -->
+            <div style="margin-top: 60px; padding-top: 30px; border-top: 2px solid var(--border-color); max-width: 600px;">
+                <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 20px;">
+                    Возможно, вы ищите один из этих разделов:
+                </p>
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                    <a href="registration.html" style="padding: 12px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; text-align: center; transition: all var(--transition-fast); display: block;">
+                        📝 Регистрация
+                    </a>
+                    <a href="schedule.html" style="padding: 12px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; text-align: center; transition: all var(--transition-fast); display: block;">
+                        📅 Расписание
+                    </a>
+                    <a href="account.html" style="padding: 12px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; text-align: center; transition: all var(--transition-fast); display: block;">
+                        👤 Личный кабинет
+                    </a>
+                    <a href="competition.html" style="padding: 12px; background: var(--bg-secondary); border: 1px solid var(--border-color); border-radius: 8px; text-align: center; transition: all var(--transition-fast); display: block;">
+                        🎯 Конкурсы
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="footer">
+        <div class="footer-content">
+            <div class="footer-contact">
+                <a href="tel:+74842234567">📞 +7 (4842) 23-45-67</a>
+                <span style="color: var(--text-muted);">|</span>
+                <a href="mailto:family@cosmos.ru">📧 family@cosmos.ru</a>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">🏠 Главная (Темная)</a>
+                <a href="index-light.html">☀️ Главная (Светлая)</a>
+                <a href="registration.html">📝 Регистрация</a>
+                <a href="competition.html">🎯 Конкурс</a>
+                <a href="account.html">👤 Личный кабинет</a>
+                <a href="404.html">⚠️ 404</a>
+            </div>
+            <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+                <p>© 2025 "Моя семья – мой космос". Все права защищены. ✨</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

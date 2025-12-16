@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация - Моя семья мой космос</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/index-page.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/print.css">
+</head>
+<body class="dark-theme">
+    
+    <!-- HEADER -->
+    <header class="header">
+        <div class="logo">🚀 МОЯ СЕМЬЯ – МОЙ КОСМОС</div>
+        <nav class="nav-menu">
+            <a href="index.html">🏠 Главная</a>
+            <a href="registration.html" style="color: var(--accent-main);">📝 Регистрация</a>
+            <a href="account.html">👤 Кабинет</a>
+            <a href="index.html#about">ℹ️ О нас</a>
+            <a href="index.html#competitions">🎯 Конкурсы</a>
+            <a href="index.html#footer">📞 Контакты</a>
+            <a href="index-light.html" title="Переключить тему" style="font-size: 1.2rem;">☀️</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- ЗАГОЛОВОК СТРАНИЦЫ -->
+        <section style="text-align: center; padding: 60px 20px;">
+            <h1 style="margin-bottom: 20px;">📝 Регистрация на мероприятие</h1>
+            <p style="font-size: 1.1rem; max-width: 600px; margin: 0 auto;">Присоединитесь к нашей космической семье! Заполните форму ниже для регистрации.</p>
+        </section>
+
+        <!-- ФОРМА РЕГИСТРАЦИИ -->
+        <section style="max-width: 700px; margin: 0 auto 60px;">
+            <div style="background: var(--bg-secondary); padding: 40px; border-radius: 12px; border: 1px solid var(--border-color);">
+                <form method="POST" action="#">
+                    <!-- ОСНОВНЫЕ ДАННЫЕ -->
+                    <h2 style="font-size: 1.5rem; margin-bottom: 30px; text-align: center; padding-bottom: 20px; border-bottom: 2px solid var(--border-color);">Ваши данные</h2>
+
+                    <div class="form-group">
+                        <label>📧 Электронная почта *</label>
+                        <input type="email" class="form-control" placeholder="your@email.com" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group" style="flex: 1;">
+                            <label>👤 Имя *</label>
+                            <input type="text" class="form-control" placeholder="Ваше имя" required>
+                        </div>
+                        <div class="form-group" style="flex: 1;">
+                            <label>👥 Фамилия *</label>
+                            <input type="text" class="form-control" placeholder="Ваша фамилия" required>
+                        </div>
+                    </div>
+
+                    <!-- ВОЗРАСТ (2 способа) -->
+                    <h3 style="font-size: 1.2rem; margin: 30px 0 20px; color: var(--accent-main);">📅 Возраст *</h3>
+                    <div style="background: var(--bg-tertiary); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+                        <div class="form-group">
+                            <label>Способ 1: Числовое значение</label>
+                            <input type="number" class="form-control" min="1" max="100" placeholder="Введите ваш возраст">
+                        </div>
+                        <div style="text-align: center; color: var(--text-muted); margin: 15px 0;">или</div>
+                        <div class="form-group">
+                            <label>Способ 2: Ползунок</label>
+                            <input type="range" min="1" max="100" value="30" style="width: 100%; cursor: pointer;">
+                        </div>
+                    </div>
+
+                    <!-- ПОЛ -->
+                    <div class="form-group">
+                        <label>👫 Пол *</label>
+                        <select class="form-control" required>
+                            <option value="">Выберите пол</option>
+                            <option value="male">🧑 Мужской</option>
+                            <option value="female">👩 Женский</option>
+                        </select>
+                    </div>
+
+                    <!-- ПАРОЛЬ -->
+                    <div class="form-row">
+                        <div class="form-group" style="flex: 1;">
+                            <label>🔑 Пароль *</label>
+                            <input type="password" class="form-control" placeholder="Не менее 8 символов" required>
+                        </div>
+                        <div class="form-group" style="flex: 1;">
+                            <label>🔐 Подтвердите пароль *</label>
+                            <input type="password" class="form-control" placeholder="Повторите пароль" required>
+                        </div>
+                    </div>
+
+                    <!-- ФОТО -->
+                    <div class="form-group">
+                        <label>📸 Семейное фото *</label>
+                        <div class="file-upload-area">
+                            <input type="file" accept="image/*" required>
+                            <div style="font-size: 3rem; margin: 20px 0;">📷</div>
+                            <p style="margin: 0; color: var(--text-secondary);">Перетащите фото сюда или нажмите для выбора</p>
+                            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 10px;">Поддерживаемые форматы: JPG, PNG (макс. 5МБ)</p>
+                        </div>
+                    </div>
+
+                    <!-- ЧЛЕНЫ СЕМЬИ -->
+                    <h2 style="font-size: 1.5rem; margin: 40px 0 30px; text-align: center; padding: 20px 0 20px; border-top: 2px solid var(--border-color); border-bottom: 2px solid var(--border-color);">👨‍👩‍👧‍👦 Члены вашей семьи</h2>
+
+                    <!-- Пример члена семьи -->
+                    <fieldset style="border: 2px solid var(--border-color); border-radius: 8px; padding: 20px; margin-bottom: 20px; background: var(--bg-tertiary);">
+                        <legend>👶 Член семьи №1</legend>
+                        <div class="form-row">
+                            <div class="form-group" style="flex: 1;">
+                                <label>Фамилия</label>
+                                <input type="text" class="form-control" placeholder="Фамилия">
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label>Имя</label>
+                                <input type="text" class="form-control" placeholder="Имя">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group" style="flex: 1;">
+                                <label>Возраст</label>
+                                <input type="number" class="form-control" min="0" max="100" placeholder="Возраст">
+                            </div>
+                            <div class="form-group" style="flex: 1;">
+                                <label>Пол</label>
+                                <select class="form-control">
+                                    <option>Выберите пол</option>
+                                    <option>🧑 Мужской</option>
+                                    <option>👩 Женский</option>
+                                </select>
+                            </div>
+                        </div>
+                        <button type="button" class="btn" style="background: var(--danger); margin-top: 10px;">🗑️ Удалить</button>
+                    </fieldset>
+
+                    <!-- КНОПКА ДОБАВЛЕНИЯ -->
+                    <button type="button" class="btn btn-secondary" style="width: 100%; margin-bottom: 30px; background: var(--bg-secondary); border: 2px dashed var(--border-color);">➕ Добавить члена семьи</button>
+
+                    <!-- СОГЛАСИЕ -->
+                    <div style="background: var(--bg-tertiary); padding: 20px; border-radius: 8px; margin-bottom: 20px;">
+                        <label style="display: flex; align-items: flex-start; gap: 12px; cursor: pointer;">
+                            <input type="checkbox" required style="margin-top: 2px;">
+                            <span style="font-size: 0.95rem;">✅ Я согласен с <a href="#" style="color: var(--accent-main);">Политикой конфиденциальности</a> и <a href="#" style="color: var(--accent-main);">Условиями использования</a></span>
+                        </label>
+                    </div>
+
+                    <!-- КНОПКА РЕГИСТРАЦИИ -->
+                    <button type="submit" class="btn" style="width: 100%; padding: 14px; font-size: 1.1rem; margin-bottom: 15px;">🚀 Зарегистрироваться</button>
+                    <p style="text-align: center; font-size: 0.95rem; color: var(--text-muted);">
+                        Уже зарегистрированы? <a href="account.html" style="color: var(--accent-main); font-weight: 600;">Войти в аккаунт</a>
+                    </p>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer id="footer" class="footer">
+        <div class="footer-content">
+            <div class="footer-contact">
+                <a href="tel:+74842234567">📞 +7 (4842) 23-45-67</a>
+                <span style="color: var(--text-muted);">|</span>
+                <a href="mailto:family@cosmos.ru">📧 family@cosmos.ru</a>
+            </div>
+            <div class="footer-nav">
+                <a href="index.html">🏠 Главная (Темная)</a>
+                <a href="index-light.html">☀️ Главная (Светлая)</a>
+                <a href="registration.html">📝 Регистрация</a>
+                <a href="competition.html">🎯 Конкурс</a>
+                <a href="account.html">👤 Личный кабинет</a>
+                <a href="404.html">⚠️ 404</a>
+            </div>
+            <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9rem;">
+                <p>© 2025 "Моя семья – мой космос". Все права защищены. ✨</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
